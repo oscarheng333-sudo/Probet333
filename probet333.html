@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="description" content="Probet333 - Malaysia's Premium Sportsbook, Live Casino, Slots, Fishing & 4D Lottery Platform">
+<meta name="keywords" content="Probet333, Malaysia sportsbook, online casino, slots, fishing games, 4D lottery">
+<meta name="theme-color" content="#071A52">
+<title>Probet333 | Premium Sportsbook & Casino Malaysia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue: #0A4DFF;
+  --navy: #071A52;
+  --navy2: #0d2370;
+  --gold: #F5C542;
+  --gold2: #e0a800;
+  --red: #E53935;
+  --bg: #F6F8FC;
+  --text: #102A43;
+  --white: #fff;
+  --glass: rgba(255,255,255,0.08);
+  --glass2: rgba(255,255,255,0.14);
+  --card-shadow: 0 4px 24px rgba(7,26,82,0.13);
+  --gold-glow: 0 0 18px rgba(245,197,66,0.35);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;border:none;font-family:'Nunito',sans-serif;}
+img{max-width:100%;}
+
+/* ===== HIDDEN PAGES ===== */
+.page{display:none;}
+.page.active{display:block;}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;top:0;z-index:1000;
+  background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);
+  border-bottom:2px solid var(--gold);
+  padding:0 1rem;
+  box-shadow:0 4px 20px rgba(7,26,82,0.4);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  height:58px;max-width:1400px;margin:0 auto;
+}
+.logo{
+  font-family:'Cinzel',serif;font-weight:900;font-size:1.5rem;
+  background:linear-gradient(135deg,var(--gold) 0%,#fff 60%,var(--gold) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  letter-spacing:.03em;white-space:nowrap;
+}
+.logo span{color:var(--gold);}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.btn-login{
+  background:transparent;border:1.5px solid var(--gold);
+  color:var(--gold);padding:.35rem .9rem;border-radius:20px;
+  font-weight:700;font-size:.8rem;transition:all .2s;
+}
+.btn-login:hover{background:var(--gold);color:var(--navy);}
+.btn-register{
+  background:linear-gradient(135deg,var(--gold) 0%,#f0a500 100%);
+  color:var(--navy);padding:.35rem .9rem;border-radius:20px;
+  font-weight:800;font-size:.8rem;box-shadow:var(--gold-glow);
+  transition:all .2s;
+}
+.btn-register:hover{transform:scale(1.04);}
+.lang-btn{
+  background:var(--glass);border:1px solid var(--glass2);
+  color:#aac4ff;padding:.3rem .6rem;border-radius:8px;
+  font-size:.75rem;font-weight:600;
+}
+.icon-btn{
+  background:none;color:#aac4ff;font-size:1.2rem;
+  padding:.3rem;border-radius:8px;transition:color .2s;
+}
+.icon-btn:hover{color:var(--gold);}
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav{
+  position:fixed;bottom:0;left:0;right:0;z-index:999;
+  background:var(--navy);border-top:2px solid rgba(245,197,66,.3);
+  display:flex;justify-content:space-around;align-items:center;
+  padding:.4rem 0 .5rem;box-shadow:0 -4px 20px rgba(7,26,82,.5);
+}
+.nav-item{
+  display:flex;flex-direction:column;align-items:center;gap:.15rem;
+  color:#aac4ff;font-size:.62rem;font-weight:600;
+  background:none;padding:.2rem .4rem;border-radius:8px;
+  transition:all .2s;min-width:46px;
+}
+.nav-item.active,.nav-item:hover{color:var(--gold);}
+.nav-item .nav-icon{font-size:1.35rem;line-height:1;}
+
+/* ===== HERO BANNER ===== */
+.hero-slider{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--navy) 0%,#0d2370 50%,#071A52 100%);
+  height:200px;
+}
+.hero-slide{
+  position:absolute;inset:0;display:flex;align-items:center;
+  padding:1.5rem;opacity:0;transform:translateX(100%);
+  transition:all .5s cubic-bezier(.4,0,.2,1);
+}
+.hero-slide.active{opacity:1;transform:translateX(0);}
+.hero-slide.prev{opacity:0;transform:translateX(-100%);}
+.hero-content{flex:1;}
+.hero-badge{
+  display:inline-block;background:var(--gold);color:var(--navy);
+  padding:.15rem .55rem;border-radius:20px;font-size:.65rem;font-weight:800;
+  text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5rem;
+}
+.hero-title{
+  font-family:'Cinzel',serif;font-size:1.5rem;font-weight:900;
+  color:#fff;line-height:1.2;margin-bottom:.3rem;
+}
+.hero-sub{color:#aac4ff;font-size:.8rem;margin-bottom:.8rem;}
+.hero-cta{
+  background:linear-gradient(135deg,var(--gold),#f0a500);
+  color:var(--navy);padding:.45rem 1.2rem;border-radius:22px;
+  font-weight:800;font-size:.82rem;box-shadow:var(--gold-glow);
+  display:inline-block;
+}
+.hero-visual{
+  width:100px;height:100px;border-radius:12px;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  font-size:4rem;flex-shrink:0;
+}
+.hero-dots{
+  position:absolute;bottom:.6rem;left:50%;transform:translateX(-50%);
+  display:flex;gap:.4rem;
+}
+.hero-dot{
+  width:6px;height:6px;border-radius:50%;
+  background:rgba(255,255,255,.3);transition:all .3s;
+}
+.hero-dot.active{background:var(--gold);width:18px;border-radius:3px;}
+
+/* ===== SECTIONS ===== */
+.section{padding:1.2rem 1rem;}
+.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:.9rem;}
+.section-title{
+  font-family:'Cinzel',serif;font-weight:700;font-size:1rem;color:var(--navy);
+  display:flex;align-items:center;gap:.4rem;
+}
+.section-title::before{content:'';display:inline-block;width:4px;height:18px;background:var(--gold);border-radius:2px;}
+.see-all{color:var(--blue);font-size:.78rem;font-weight:700;}
+
+/* ===== QUICK CATS ===== */
+.cat-scroll{
+  display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.4rem;
+  scrollbar-width:none;
+}
+.cat-scroll::-webkit-scrollbar{display:none;}
+.cat-item{
+  display:flex;flex-direction:column;align-items:center;gap:.3rem;
+  min-width:68px;background:#fff;border-radius:14px;padding:.7rem .4rem;
+  box-shadow:var(--card-shadow);border:1.5px solid transparent;
+  transition:all .2s;cursor:pointer;
+}
+.cat-item:hover,.cat-item.active{
+  border-color:var(--gold);
+  box-shadow:var(--gold-glow),var(--card-shadow);
+}
+.cat-icon{font-size:1.6rem;line-height:1;}
+.cat-label{font-size:.62rem;font-weight:700;color:var(--navy);}
+
+/* ===== GAME CARDS ===== */
+.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;}
+.game-card{
+  background:#fff;border-radius:12px;overflow:hidden;
+  box-shadow:var(--card-shadow);cursor:pointer;
+  transition:transform .2s;position:relative;
+}
+.game-card:hover{transform:translateY(-2px);}
+.game-thumb{
+  height:80px;display:flex;align-items:center;justify-content:center;
+  font-size:2.4rem;position:relative;
+}
+.game-badge{
+  position:absolute;top:.3rem;left:.3rem;
+  padding:.1rem .35rem;border-radius:6px;
+  font-size:.58rem;font-weight:800;text-transform:uppercase;
+}
+.badge-hot{background:#E53935;color:#fff;}
+.badge-new{background:#00c853;color:#fff;}
+.badge-jackpot{background:var(--gold);color:var(--navy);}
+.game-name{
+  padding:.4rem .5rem;font-size:.65rem;font-weight:700;
+  color:var(--navy);text-align:center;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;
+}
+
+/* ===== JACKPOT COUNTER ===== */
+.jackpot-bar{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  border-radius:16px;padding:1rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;
+  border:1.5px solid rgba(245,197,66,.3);
+}
+.jackpot-label{color:#aac4ff;font-size:.72rem;font-weight:600;margin-bottom:.3rem;}
+.jackpot-amount{
+  font-family:'Cinzel',serif;font-size:1.8rem;font-weight:900;
+  background:linear-gradient(135deg,var(--gold),#fff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.jackpot-icon{font-size:3rem;}
+
+/* ===== PROMO CARDS ===== */
+.promo-scroll{display:flex;gap:.8rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none;}
+.promo-scroll::-webkit-scrollbar{display:none;}
+.promo-card{
+  min-width:220px;border-radius:16px;padding:1.2rem;
+  background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);
+  border:1.5px solid rgba(245,197,66,.25);color:#fff;
+  flex-shrink:0;position:relative;overflow:hidden;
+}
+.promo-card::after{
+  content:'';position:absolute;top:-30px;right:-30px;
+  width:100px;height:100px;border-radius:50%;
+  background:rgba(245,197,66,.08);
+}
+.promo-bonus{
+  font-family:'Cinzel',serif;font-size:1.4rem;font-weight:900;
+  color:var(--gold);margin-bottom:.3rem;
+}
+.promo-name{font-weight:700;font-size:.85rem;margin-bottom:.3rem;}
+.promo-desc{font-size:.72rem;color:#aac4ff;margin-bottom:.8rem;}
+.promo-btn{
+  background:var(--gold);color:var(--navy);
+  padding:.3rem .9rem;border-radius:20px;
+  font-size:.75rem;font-weight:800;display:inline-block;
+}
+
+/* ===== VIP CARDS ===== */
+.vip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.vip-card{
+  border-radius:14px;padding:1rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.vip-silver{background:linear-gradient(135deg,#667eea,#764ba2);}
+.vip-gold{background:linear-gradient(135deg,#f6d365,#fda085);}
+.vip-platinum{background:linear-gradient(135deg,#4facfe,#00f2fe);}
+.vip-diamond{background:linear-gradient(135deg,#43e97b,#38f9d7);}
+.vip-icon{font-size:2rem;margin-bottom:.4rem;}
+.vip-name{font-family:'Cinzel',serif;font-weight:900;font-size:.9rem;color:#fff;margin-bottom:.3rem;}
+.vip-perk{font-size:.65rem;color:rgba(255,255,255,.85);font-weight:600;}
+
+/* ===== SPORT CARDS ===== */
+.sport-card{
+  background:#fff;border-radius:14px;padding:.9rem;
+  box-shadow:var(--card-shadow);margin-bottom:.7rem;
+  border-left:4px solid var(--blue);
+}
+.sport-teams{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem;}
+.team-name{font-weight:700;font-size:.82rem;color:var(--navy);}
+.vs-badge{background:var(--navy);color:#fff;padding:.2rem .5rem;border-radius:8px;font-size:.7rem;font-weight:800;}
+.odds-row{display:flex;gap:.5rem;}
+.odd-btn{
+  flex:1;background:var(--bg);border:1.5px solid #dde5f5;
+  border-radius:10px;padding:.5rem .3rem;text-align:center;
+  cursor:pointer;transition:all .2s;
+}
+.odd-btn:hover,.odd-btn.selected{background:var(--blue);border-color:var(--blue);}
+.odd-btn:hover .odd-label,.odd-btn.selected .odd-label{color:#fff;}
+.odd-btn:hover .odd-val,.odd-btn.selected .odd-val{color:#fff;}
+.odd-label{font-size:.6rem;color:#7a8fa6;font-weight:600;}
+.odd-val{font-size:.88rem;font-weight:800;color:var(--navy);}
+.live-badge{
+  display:inline-block;background:var(--red);color:#fff;
+  padding:.1rem .45rem;border-radius:6px;font-size:.6rem;font-weight:800;
+  animation:pulse 1.5s infinite;margin-right:.4rem;
+}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.6;}}
+
+/* ===== CASINO TABLE CARDS ===== */
+.casino-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.casino-card{
+  background:linear-gradient(135deg,#0d1b4b,#1a2f6e);
+  border-radius:14px;overflow:hidden;border:1.5px solid rgba(245,197,66,.2);
+  cursor:pointer;transition:transform .2s;
+}
+.casino-card:hover{transform:scale(1.02);}
+.casino-thumb{height:90px;display:flex;align-items:center;justify-content:center;font-size:3rem;}
+.casino-info{padding:.6rem;text-align:center;}
+.casino-name{font-weight:700;font-size:.78rem;color:#fff;}
+.casino-players{font-size:.62rem;color:#aac4ff;margin-top:.2rem;}
+
+/* ===== SLOT CARDS ===== */
+.slot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;}
+.slot-card{
+  background:#fff;border-radius:12px;overflow:hidden;
+  box-shadow:var(--card-shadow);cursor:pointer;
+  transition:transform .2s;position:relative;
+}
+.slot-card:hover{transform:translateY(-3px);}
+.slot-thumb{
+  height:85px;display:flex;align-items:center;
+  justify-content:center;font-size:2.5rem;
+}
+.slot-name{padding:.4rem;font-size:.63rem;font-weight:700;color:var(--navy);text-align:center;}
+
+/* ===== FORM STYLES ===== */
+.form-page{
+  min-height:100vh;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#0f3380 100%);
+  display:flex;flex-direction:column;
+}
+.form-hero{
+  padding:2rem 1.5rem 1rem;text-align:center;
+}
+.form-logo{
+  font-family:'Cinzel',serif;font-size:2rem;font-weight:900;
+  background:linear-gradient(135deg,var(--gold),#fff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:.5rem;
+}
+.form-sub{color:#aac4ff;font-size:.85rem;}
+.form-card{
+  background:#fff;border-radius:24px 24px 0 0;padding:1.5rem;
+  flex:1;margin-top:1rem;
+}
+.form-group{margin-bottom:1rem;}
+.form-label{font-size:.78rem;font-weight:700;color:var(--navy);margin-bottom:.35rem;display:block;}
+.form-input{
+  width:100%;background:#f0f4ff;border:1.5px solid #dde5f5;
+  border-radius:12px;padding:.75rem 1rem;font-family:'Nunito',sans-serif;
+  font-size:.88rem;color:var(--text);outline:none;transition:border .2s;
+}
+.form-input:focus{border-color:var(--blue);}
+.btn-primary{
+  width:100%;background:linear-gradient(135deg,var(--blue),#0036cc);
+  color:#fff;border-radius:14px;padding:.9rem;font-weight:800;
+  font-size:.95rem;letter-spacing:.02em;box-shadow:0 4px 18px rgba(10,77,255,.35);
+  transition:all .2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(10,77,255,.45);}
+.btn-gold{
+  width:100%;background:linear-gradient(135deg,var(--gold),#f0a500);
+  color:var(--navy);border-radius:14px;padding:.9rem;font-weight:800;
+  font-size:.95rem;box-shadow:var(--gold-glow);transition:all .2s;
+}
+
+/* ===== WALLET ===== */
+.wallet-hero{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  padding:1.5rem 1rem;text-align:center;
+  border-radius:0 0 24px 24px;
+}
+.wallet-bal-label{color:#aac4ff;font-size:.78rem;font-weight:600;margin-bottom:.3rem;}
+.wallet-balance{
+  font-family:'Cinzel',serif;font-size:2.5rem;font-weight:900;
+  background:linear-gradient(135deg,var(--gold),#fff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.wallet-actions{display:flex;gap:.7rem;margin-top:1rem;justify-content:center;}
+.wallet-btn{
+  background:var(--glass2);border:1.5px solid rgba(245,197,66,.3);
+  color:#fff;padding:.5rem 1.2rem;border-radius:22px;
+  font-weight:700;font-size:.82rem;
+}
+
+/* ===== TRANSACTION ROWS ===== */
+.tx-row{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.75rem 0;border-bottom:1px solid #eef2ff;
+}
+.tx-icon{
+  width:38px;height:38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;margin-right:.75rem;flex-shrink:0;
+}
+.tx-deposit{background:#e8f5e9;}
+.tx-withdraw{background:#fce4ec;}
+.tx-info{flex:1;}
+.tx-title{font-weight:700;font-size:.82rem;color:var(--navy);}
+.tx-date{font-size:.65rem;color:#7a8fa6;}
+.tx-amount{font-weight:800;font-size:.88rem;}
+.tx-pos{color:#2e7d32;}
+.tx-neg{color:var(--red);}
+
+/* ===== LEADERBOARD ===== */
+.lb-row{
+  display:flex;align-items:center;gap:.75rem;
+  padding:.7rem;background:#fff;border-radius:12px;
+  margin-bottom:.5rem;box-shadow:var(--card-shadow);
+}
+.lb-rank{
+  width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:.82rem;flex-shrink:0;
+}
+.lb-rank-1{background:var(--gold);color:var(--navy);}
+.lb-rank-2{background:#c0c0c0;color:#fff;}
+.lb-rank-3{background:#cd7f32;color:#fff;}
+.lb-rank-n{background:#f0f4ff;color:var(--navy);}
+.lb-name{flex:1;font-weight:700;font-size:.82rem;color:var(--navy);}
+.lb-amount{font-weight:800;font-size:.85rem;color:var(--blue);}
+
+/* ===== MISSION ===== */
+.mission-card{
+  background:#fff;border-radius:14px;padding:.9rem;
+  box-shadow:var(--card-shadow);margin-bottom:.6rem;
+  display:flex;align-items:center;gap:.8rem;
+}
+.mission-icon{font-size:1.8rem;flex-shrink:0;}
+.mission-info{flex:1;}
+.mission-title{font-weight:700;font-size:.82rem;color:var(--navy);margin-bottom:.2rem;}
+.mission-desc{font-size:.68rem;color:#7a8fa6;}
+.mission-progress{
+  height:5px;background:#f0f4ff;border-radius:3px;margin-top:.4rem;
+}
+.mission-bar{height:100%;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:3px;}
+.mission-claim{
+  background:var(--gold);color:var(--navy);
+  padding:.35rem .7rem;border-radius:10px;
+  font-size:.7rem;font-weight:800;white-space:nowrap;
+}
+.mission-done{background:#f0f4ff;color:#aac4ff;padding:.35rem .7rem;border-radius:10px;font-size:.7rem;font-weight:700;}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border-radius:12px;margin-bottom:.5rem;
+  box-shadow:0 2px 10px rgba(7,26,82,.07);overflow:hidden;
+}
+.faq-q{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.85rem 1rem;cursor:pointer;font-weight:700;font-size:.82rem;
+  color:var(--navy);
+}
+.faq-a{
+  padding:0 1rem;max-height:0;overflow:hidden;
+  font-size:.78rem;color:#7a8fa6;line-height:1.6;
+  transition:max-height .3s,padding .3s;
+}
+.faq-a.open{max-height:200px;padding:.5rem 1rem .85rem;}
+
+/* ===== AFFILIATE ===== */
+.affiliate-hero{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  padding:1.5rem;border-radius:16px;margin-bottom:1rem;
+}
+.aff-ref-box{
+  background:rgba(255,255,255,.1);border:1.5px dashed rgba(245,197,66,.5);
+  border-radius:12px;padding:.8rem;text-align:center;margin-top:.8rem;
+}
+.aff-code{
+  font-family:'Cinzel',serif;font-size:1.3rem;font-weight:900;
+  color:var(--gold);letter-spacing:.1em;
+}
+.comm-table{width:100%;border-collapse:collapse;}
+.comm-table th{
+  background:var(--navy);color:#aac4ff;
+  padding:.6rem .7rem;font-size:.72rem;font-weight:700;
+}
+.comm-table td{
+  padding:.6rem .7rem;font-size:.75rem;
+  border-bottom:1px solid #eef2ff;
+}
+.comm-table tr:nth-child(even){background:#f7f9ff;}
+
+/* ===== DOWNLOAD ===== */
+.dl-card{
+  background:#fff;border-radius:16px;padding:1.2rem;
+  box-shadow:var(--card-shadow);margin-bottom:.8rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.dl-icon{font-size:2.5rem;}
+.dl-btn{
+  background:var(--navy);color:#fff;
+  padding:.5rem 1rem;border-radius:22px;
+  font-weight:800;font-size:.78rem;white-space:nowrap;
+}
+
+/* ===== PROFILE ===== */
+.profile-hero{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  padding:1.5rem 1rem 2.5rem;
+  text-align:center;
+}
+.profile-avatar{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--gold);display:flex;align-items:center;justify-content:center;
+  font-size:2rem;margin:0 auto .7rem;border:3px solid rgba(255,255,255,.3);
+}
+.profile-name{font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:#fff;}
+.profile-vip{display:inline-block;background:var(--gold);color:var(--navy);padding:.2rem .7rem;border-radius:20px;font-size:.72rem;font-weight:800;margin-top:.4rem;}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1rem;}
+.stat-box{background:rgba(255,255,255,.12);border-radius:10px;padding:.6rem;text-align:center;}
+.stat-val{font-weight:800;font-size:.95rem;color:#fff;}
+.stat-key{font-size:.6rem;color:#aac4ff;margin-top:.2rem;}
+.menu-item{
+  display:flex;align-items:center;gap:.75rem;
+  padding:.85rem 1rem;background:#fff;border-radius:12px;
+  margin-bottom:.4rem;box-shadow:0 2px 8px rgba(7,26,82,.06);
+  font-weight:600;font-size:.82rem;color:var(--navy);cursor:pointer;
+}
+.menu-item-icon{font-size:1.2rem;width:28px;text-align:center;}
+.menu-arrow{margin-left:auto;color:#ccc;}
+
+/* ===== LOTTERY ===== */
+.lottery-draw{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  border-radius:16px;padding:1.2rem;margin-bottom:.8rem;
+  border:1.5px solid rgba(245,197,66,.25);
+}
+.lottery-name{color:var(--gold);font-family:'Cinzel',serif;font-weight:700;font-size:.9rem;margin-bottom:.3rem;}
+.lottery-date{color:#aac4ff;font-size:.7rem;margin-bottom:.7rem;}
+.lottery-balls{display:flex;gap:.4rem;flex-wrap:wrap;}
+.ball{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--gold);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:.88rem;
+  box-shadow:var(--gold-glow);
+}
+.ball-sp{background:var(--red);color:#fff;}
+
+/* ===== FISHING CARDS ===== */
+.fish-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.fish-card{
+  border-radius:14px;overflow:hidden;cursor:pointer;
+  transition:transform .2s;position:relative;
+  background:linear-gradient(135deg,#0d47a1,#1565c0);
+  border:1.5px solid rgba(245,197,66,.2);
+}
+.fish-card:hover{transform:scale(1.02);}
+.fish-thumb{
+  height:80px;display:flex;align-items:center;
+  justify-content:center;font-size:3rem;
+}
+.fish-info{padding:.6rem;color:#fff;}
+.fish-name{font-weight:700;font-size:.78rem;}
+.fish-multi{color:var(--gold);font-size:.68rem;font-weight:700;}
+
+/* ===== TESTIMONIALS ===== */
+.testimonial-scroll{display:flex;gap:.8rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none;}
+.testimonial-scroll::-webkit-scrollbar{display:none;}
+.testi-card{
+  min-width:220px;background:#fff;border-radius:14px;padding:1rem;
+  box-shadow:var(--card-shadow);flex-shrink:0;
+}
+.testi-stars{color:var(--gold);font-size:.9rem;margin-bottom:.4rem;}
+.testi-text{font-size:.75rem;color:#7a8fa6;line-height:1.5;margin-bottom:.6rem;}
+.testi-name{font-weight:800;font-size:.78rem;color:var(--navy);}
+
+/* ===== HELP CENTER ===== */
+.help-card{
+  background:#fff;border-radius:14px;padding:1rem;
+  box-shadow:var(--card-shadow);margin-bottom:.6rem;
+  display:flex;align-items:center;gap:.8rem;cursor:pointer;
+}
+.help-icon{
+  width:44px;height:44px;border-radius:12px;
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;flex-shrink:0;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--navy);color:#aac4ff;
+  padding:1.5rem 1rem 5rem;font-size:.72rem;
+}
+.footer-logo{
+  font-family:'Cinzel',serif;font-weight:900;font-size:1.3rem;
+  background:linear-gradient(135deg,var(--gold),#fff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:.7rem;
+}
+.footer-links{display:flex;flex-wrap:wrap;gap:.5rem .8rem;margin-bottom:.8rem;}
+.footer-links a{color:#7a8fa6;font-size:.7rem;font-weight:600;}
+.footer-disclaimer{font-size:.65rem;color:#4a6080;line-height:1.6;}
+.footer-18{
+  display:inline-block;background:#2a3f6b;color:#7a8fa6;
+  padding:.3rem .7rem;border-radius:8px;font-weight:800;font-size:.75rem;
+  margin-bottom:.6rem;border:1px solid #3a5080;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(min-width:768px){
+  .header-inner{padding:0 2rem;}
+  .game-grid{grid-template-columns:repeat(6,1fr);}
+  .casino-grid{grid-template-columns:repeat(4,1fr);}
+  .fish-grid{grid-template-columns:repeat(4,1fr);}
+  .hero-slider{height:260px;}
+  .bottom-nav{max-width:600px;left:50%;transform:translateX(-50%);border-radius:20px 20px 0 0;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-inner">
+    <div class="logo" onclick="showPage('home')">⬡ Probet<span>333</span></div>
+    <div class="header-actions">
+      <button class="lang-btn" onclick="cycleLang()">🌐 <span id="lang-label">EN</span></button>
+      <button class="btn-login" onclick="showPage('login')">Login</button>
+      <button class="btn-register" onclick="showPage('register')">Register</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== PAGES ===== -->
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+
+  <!-- Hero Slider -->
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active">
+      <div class="hero-content">
+        <div class="hero-badge">🔥 Welcome Bonus</div>
+        <div class="hero-title">100% First<br>Deposit Bonus</div>
+        <div class="hero-sub">Up to MYR 3,000 • Min Deposit MYR 30</div>
+        <a href="#" class="hero-cta" onclick="showPage('register')">Claim Now →</a>
+      </div>
+      <div class="hero-visual" style="background:linear-gradient(135deg,rgba(245,197,66,.15),rgba(10,77,255,.15))">🎰</div>
+    </div>
+    <div class="hero-slide">
+      <div class="hero-content">
+        <div class="hero-badge">⚽ Sportsbook</div>
+        <div class="hero-title">Live Betting<br>Best Odds</div>
+        <div class="hero-sub">1000+ events daily • Instant payout</div>
+        <a href="#" class="hero-cta" onclick="showPage('sports')">Bet Now →</a>
+      </div>
+      <div class="hero-visual" style="background:linear-gradient(135deg,rgba(10,77,255,.15),rgba(0,200,83,.1))">⚽</div>
+    </div>
+    <div class="hero-slide">
+      <div class="hero-content">
+        <div class="hero-badge">👑 VIP Club</div>
+        <div class="hero-title">Diamond VIP<br>Rewards</div>
+        <div class="hero-sub">Exclusive cashback • Priority support</div>
+        <a href="#" class="hero-cta" onclick="showPage('vip')">Join VIP →</a>
+      </div>
+      <div class="hero-visual" style="background:linear-gradient(135deg,rgba(245,197,66,.2),rgba(229,57,53,.1))">💎</div>
+    </div>
+    <div class="hero-slide">
+      <div class="hero-content">
+        <div class="hero-badge">🎣 Fishing</div>
+        <div class="hero-title">Win Big<br>Fish Arcade</div>
+        <div class="hero-sub">Multiplayer • Huge jackpots</div>
+        <a href="#" class="hero-cta" onclick="showPage('fishing')">Play Now →</a>
+      </div>
+      <div class="hero-visual" style="background:linear-gradient(135deg,rgba(0,176,255,.15),rgba(0,200,83,.1))">🐠</div>
+    </div>
+    <div class="hero-dots">
+      <div class="hero-dot active" onclick="goSlide(0)"></div>
+      <div class="hero-dot" onclick="goSlide(1)"></div>
+      <div class="hero-dot" onclick="goSlide(2)"></div>
+      <div class="hero-dot" onclick="goSlide(3)"></div>
+    </div>
+  </div>
+
+  <!-- Quick Categories -->
+  <div class="section">
+    <div class="cat-scroll">
+      <div class="cat-item active" onclick="showPage('sports')"><div class="cat-icon">⚽</div><div class="cat-label">Sports</div></div>
+      <div class="cat-item" onclick="showPage('casino')"><div class="cat-icon">🃏</div><div class="cat-label">Casino</div></div>
+      <div class="cat-item" onclick="showPage('slots')"><div class="cat-icon">🎰</div><div class="cat-label">Slots</div></div>
+      <div class="cat-item" onclick="showPage('fishing')"><div class="cat-icon">🎣</div><div class="cat-label">Fishing</div></div>
+      <div class="cat-item" onclick="showPage('lottery')"><div class="cat-icon">🎱</div><div class="cat-label">4D Lotto</div></div>
+      <div class="cat-item"><div class="cat-icon">🎮</div><div class="cat-label">E-Sports</div></div>
+    </div>
+  </div>
+
+  <!-- Jackpot Counter -->
+  <div class="section" style="padding-top:0">
+    <div class="jackpot-bar">
+      <div>
+        <div class="jackpot-label">🏆 PROGRESSIVE JACKPOT</div>
+        <div class="jackpot-amount" id="jackpot-num">MYR 4,283,916</div>
+        <div style="color:#aac4ff;font-size:.65rem;margin-top:.2rem;">Updated live every 3 seconds</div>
+      </div>
+      <div class="jackpot-icon">💰</div>
+    </div>
+  </div>
+
+  <!-- Trending Games -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">Trending Now</div>
+      <span class="see-all" onclick="showPage('slots')">See All</span>
+    </div>
+    <div class="game-grid">
+      <div class="game-card" onclick="showPage('slots')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#1a237e,#283593)">🎰<div class="game-badge badge-hot">HOT</div></div>
+        <div class="game-name">Fortune Tiger</div>
+      </div>
+      <div class="game-card" onclick="showPage('casino')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#4a148c,#6a1b9a)">🃏<div class="game-badge badge-new">NEW</div></div>
+        <div class="game-name">Live Baccarat</div>
+      </div>
+      <div class="game-card" onclick="showPage('slots')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#b71c1c,#c62828)">🎲<div class="game-badge badge-jackpot">JACKPOT</div></div>
+        <div class="game-name">Mega Millions</div>
+      </div>
+      <div class="game-card" onclick="showPage('fishing')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#006064,#00838f)">🐠</div>
+        <div class="game-name">Fish Hunter</div>
+      </div>
+      <div class="game-card" onclick="showPage('casino')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">🃏<div class="game-badge badge-hot">HOT</div></div>
+        <div class="game-name">Speed Blackjack</div>
+      </div>
+      <div class="game-card" onclick="showPage('slots')">
+        <div class="game-thumb" style="background:linear-gradient(135deg,#e65100,#f57c00)">🎯</div>
+        <div class="game-name">Gates of Olympus</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promotions -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">Hot Promotions</div>
+      <span class="see-all" onclick="showPage('promo')">See All</span>
+    </div>
+    <div class="promo-scroll">
+      <div class="promo-card">
+        <div class="promo-bonus">100%</div>
+        <div class="promo-name">Welcome Bonus</div>
+        <div class="promo-desc">First deposit bonus up to MYR 3,000</div>
+        <div class="promo-btn" onclick="showPage('promo')">Claim</div>
+      </div>
+      <div class="promo-card">
+        <div class="promo-bonus">10%</div>
+        <div class="promo-name">Daily Cashback</div>
+        <div class="promo-desc">Get back 10% on all losses daily</div>
+        <div class="promo-btn" onclick="showPage('promo')">Claim</div>
+      </div>
+      <div class="promo-card">
+        <div class="promo-bonus">MYR 38</div>
+        <div class="promo-name">Referral Bonus</div>
+        <div class="promo-desc">Earn for every friend you refer</div>
+        <div class="promo-btn" onclick="showPage('affiliate')">Share</div>
+      </div>
+      <div class="promo-card">
+        <div class="promo-bonus">5%</div>
+        <div class="promo-name">Sports Rebate</div>
+        <div class="promo-desc">Weekly rebate on sportsbook bets</div>
+        <div class="promo-btn" onclick="showPage('promo')">Claim</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIP Club Preview -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">VIP Club</div>
+      <span class="see-all" onclick="showPage('vip')">Join Now</span>
+    </div>
+    <div class="vip-grid">
+      <div class="vip-card vip-silver" onclick="showPage('vip')">
+        <div class="vip-icon">🥈</div>
+        <div class="vip-name">Silver</div>
+        <div class="vip-perk">5% Cashback</div>
+      </div>
+      <div class="vip-card vip-gold" onclick="showPage('vip')">
+        <div class="vip-icon">🥇</div>
+        <div class="vip-name">Gold</div>
+        <div class="vip-perk">8% Cashback</div>
+      </div>
+      <div class="vip-card vip-platinum" onclick="showPage('vip')">
+        <div class="vip-icon">🏆</div>
+        <div class="vip-name">Platinum</div>
+        <div class="vip-perk">12% Cashback</div>
+      </div>
+      <div class="vip-card vip-diamond" onclick="showPage('vip')">
+        <div class="vip-icon">💎</div>
+        <div class="vip-name">Diamond</div>
+        <div class="vip-perk">20% Cashback</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">Member Reviews</div>
+    </div>
+    <div class="testimonial-scroll">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Best platform in Malaysia! Fast withdrawal and great odds. I won MYR 12,000 last month!"</div>
+        <div class="testi-name">Ahmad K. — Kuala Lumpur</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"The live casino is incredible. Real dealers, smooth interface. Diamond VIP benefits are amazing!"</div>
+        <div class="testi-name">Mei Lin — Penang</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★☆</div>
+        <div class="testi-text">"Fishing game is so fun! Won big on Fish Hunter. Customer support responds very fast."</div>
+        <div class="testi-name">Ravi S. — Johor</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">FAQ</div>
+    </div>
+    <div id="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(0)">How do I make a deposit? <span>+</span></div>
+        <div class="faq-a" id="faq-0">Go to Wallet, click Deposit, choose your payment method (FPX, Touch N Go, Boost, DuitNow), enter amount and complete. Funds credited instantly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(1)">How fast are withdrawals? <span>+</span></div>
+        <div class="faq-a" id="faq-1">Withdrawals processed within 5–15 minutes for most banks. VIP members enjoy priority processing within 2 minutes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(2)">Is Probet333 safe and licensed? <span>+</span></div>
+        <div class="faq-a" id="faq-2">Probet333 operates under international gaming licenses with SSL encryption, fair play certification, and responsible gaming tools for all members.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(3)">How do I claim the welcome bonus? <span>+</span></div>
+        <div class="faq-a" id="faq-3">Register a new account, make your first deposit of minimum MYR 30, and the 100% bonus is credited automatically within seconds.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">⬡ Probet333</div>
+    <div class="footer-18">18+ Responsible Gaming</div>
+    <div class="footer-links">
+      <a href="#" onclick="showPage('help')">Help Center</a>
+      <a href="#" onclick="showPage('promo')">Promotions</a>
+      <a href="#" onclick="showPage('affiliate')">Affiliate</a>
+      <a href="#" onclick="showPage('download')">Download App</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Responsible Gaming</a>
+    </div>
+    <div class="footer-disclaimer">
+      Probet333 is intended for entertainment purposes. Must be 18+ to participate. Please gamble responsibly. 
+      If you need help, contact our support team 24/7. © 2024 Probet333. All rights reserved.
+    </div>
+  </footer>
+</div>
+
+<!-- SPORTS PAGE -->
+<div id="page-sports" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem;color:#fff">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold);margin-bottom:.8rem">⚽ Sportsbook</div>
+    <div style="display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;padding-bottom:.3rem">
+      <button style="background:var(--gold);color:var(--navy);padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;white-space:nowrap">⚽ Football</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;white-space:nowrap;border:1px solid var(--glass2)">🏀 Basketball</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;white-space:nowrap;border:1px solid var(--glass2)">🎾 Tennis</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;white-space:nowrap;border:1px solid var(--glass2)">🎮 E-Sports</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-title" style="margin-bottom:.8rem">Live Matches</div>
+    <div class="sport-card">
+      <div style="display:flex;align-items:center;margin-bottom:.5rem">
+        <span class="live-badge">● LIVE</span>
+        <span style="font-size:.68rem;color:#7a8fa6">EPL • 72' • Anfield</span>
+      </div>
+      <div class="sport-teams">
+        <div style="text-align:left"><div class="team-name">Liverpool</div><div style="font-size:.7rem;color:#7a8fa6">Home</div></div>
+        <div style="text-align:center">
+          <div style="font-family:'Cinzel',serif;font-size:1.4rem;font-weight:900;color:var(--navy)">2 - 1</div>
+          <div class="vs-badge">FT Soon</div>
+        </div>
+        <div style="text-align:right"><div class="team-name">Man City</div><div style="font-size:.7rem;color:#7a8fa6">Away</div></div>
+      </div>
+      <div class="odds-row">
+        <div class="odd-btn"><div class="odd-label">1 Win</div><div class="odd-val">1.85</div></div>
+        <div class="odd-btn"><div class="odd-label">Draw</div><div class="odd-val">3.40</div></div>
+        <div class="odd-btn"><div class="odd-label">2 Win</div><div class="odd-val">2.10</div></div>
+      </div>
+    </div>
+    <div class="sport-card">
+      <div style="display:flex;align-items:center;margin-bottom:.5rem">
+        <span class="live-badge">● LIVE</span>
+        <span style="font-size:.68rem;color:#7a8fa6">La Liga • 55' • Bernabéu</span>
+      </div>
+      <div class="sport-teams">
+        <div style="text-align:left"><div class="team-name">Real Madrid</div></div>
+        <div style="text-align:center">
+          <div style="font-family:'Cinzel',serif;font-size:1.4rem;font-weight:900;color:var(--navy)">1 - 0</div>
+          <div class="vs-badge">HT Soon</div>
+        </div>
+        <div style="text-align:right"><div class="team-name">Barcelona</div></div>
+      </div>
+      <div class="odds-row">
+        <div class="odd-btn"><div class="odd-label">1 Win</div><div class="odd-val">1.65</div></div>
+        <div class="odd-btn"><div class="odd-label">Draw</div><div class="odd-val">3.80</div></div>
+        <div class="odd-btn"><div class="odd-label">2 Win</div><div class="odd-val">2.55</div></div>
+      </div>
+    </div>
+    <div class="section-title" style="margin:1.2rem 0 .8rem">Upcoming Matches</div>
+    <div class="sport-card" style="border-left-color:var(--gold)">
+      <div style="font-size:.68rem;color:#7a8fa6;margin-bottom:.5rem">EPL • Tomorrow 21:00 MYT</div>
+      <div class="sport-teams">
+        <div><div class="team-name">Arsenal</div></div>
+        <div class="vs-badge">VS</div>
+        <div><div class="team-name">Chelsea</div></div>
+      </div>
+      <div class="odds-row" style="margin-top:.6rem">
+        <div class="odd-btn"><div class="odd-label">1 Win</div><div class="odd-val">2.20</div></div>
+        <div class="odd-btn"><div class="odd-label">Draw</div><div class="odd-val">3.25</div></div>
+        <div class="odd-btn"><div class="odd-label">2 Win</div><div class="odd-val">3.10</div></div>
+      </div>
+    </div>
+    <div class="sport-card" style="border-left-color:var(--gold)">
+      <div style="font-size:.68rem;color:#7a8fa6;margin-bottom:.5rem">NBA • Today 10:00 MYT</div>
+      <div class="sport-teams">
+        <div><div class="team-name">Lakers</div></div>
+        <div class="vs-badge">VS</div>
+        <div><div class="team-name">Warriors</div></div>
+      </div>
+      <div class="odds-row" style="margin-top:.6rem">
+        <div class="odd-btn"><div class="odd-label">1 Win</div><div class="odd-val">1.95</div></div>
+        <div class="odd-btn"><div class="odd-label">Draw</div><div class="odd-val">—</div></div>
+        <div class="odd-btn"><div class="odd-label">2 Win</div><div class="odd-val">1.88</div></div>
+      </div>
+    </div>
+    <!-- Betting Slip -->
+    <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:16px;padding:1rem;margin-top:1rem;border:1.5px solid rgba(245,197,66,.25)">
+      <div style="font-family:'Cinzel',serif;font-weight:700;color:var(--gold);font-size:.9rem;margin-bottom:.7rem">🎫 Betting Slip (Demo)</div>
+      <div style="background:rgba(255,255,255,.08);border-radius:10px;padding:.7rem;margin-bottom:.5rem">
+        <div style="color:#fff;font-size:.75rem;font-weight:700">Liverpool vs Man City</div>
+        <div style="color:#aac4ff;font-size:.68rem">1 Win @ 1.85</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem">
+        <span style="color:#aac4ff;font-size:.75rem">Stake:</span>
+        <input type="number" placeholder="MYR 50" style="flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;color:#fff;padding:.4rem .6rem;font-size:.82rem;outline:none" />
+      </div>
+      <div style="display:flex;justify-content:space-between;color:#aac4ff;font-size:.72rem;margin-bottom:.7rem">
+        <span>Potential Win:</span>
+        <span style="color:var(--gold);font-weight:800">MYR 92.50</span>
+      </div>
+      <button class="btn-gold" style="font-size:.82rem;padding:.65rem">Place Bet</button>
+    </div>
+  </div>
+</div>
+
+<!-- CASINO PAGE -->
+<div id="page-casino" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold);margin-bottom:.8rem">🃏 Live Casino</div>
+    <div style="display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;padding-bottom:.3rem">
+      <button style="background:var(--gold);color:var(--navy);padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem">All</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">Baccarat</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">Blackjack</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">Roulette</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">Poker</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="casino-grid">
+      <div class="casino-card"><div class="casino-thumb">🃏</div><div class="casino-info"><div class="casino-name">Speed Baccarat</div><div class="casino-players">👥 2,840 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb" style="font-size:2.5rem">🎯</div><div class="casino-info"><div class="casino-name">Live Roulette</div><div class="casino-players">👥 1,234 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">🃏</div><div class="casino-info"><div class="casino-name">Blackjack VIP</div><div class="casino-players">👥 890 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">🐉</div><div class="casino-info"><div class="casino-name">Dragon Tiger</div><div class="casino-players">👥 3,120 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">🎲</div><div class="casino-info"><div class="casino-name">Sic Bo Live</div><div class="casino-players">👥 560 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">♠️</div><div class="casino-info"><div class="casino-name">Texas Hold'em</div><div class="casino-players">👥 410 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">🃏</div><div class="casino-info"><div class="casino-name">Baccarat Squeeze</div><div class="casino-players">👥 1,650 playing</div></div></div>
+      <div class="casino-card"><div class="casino-thumb">🎴</div><div class="casino-info"><div class="casino-name">Fan Tan</div><div class="casino-players">👥 720 playing</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SLOTS PAGE -->
+<div id="page-slots" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold);margin-bottom:.8rem">🎰 Slot Games</div>
+    <div style="background:rgba(255,255,255,.1);border-radius:10px;display:flex;align-items:center;padding:.5rem .8rem;gap:.5rem;margin-bottom:.6rem">
+      <span style="color:#aac4ff">🔍</span>
+      <input placeholder="Search games..." style="background:none;border:none;outline:none;color:#fff;font-family:'Nunito',sans-serif;font-size:.82rem;width:100%" />
+    </div>
+    <div style="display:flex;gap:.5rem;overflow-x:auto;scrollbar-width:none;padding-bottom:.3rem">
+      <button style="background:var(--gold);color:var(--navy);padding:.3rem .7rem;border-radius:20px;font-weight:700;font-size:.7rem;white-space:nowrap">All</button>
+      <button style="background:var(--glass2);color:#fff;padding:.3rem .7rem;border-radius:20px;font-weight:700;font-size:.7rem;white-space:nowrap;border:1px solid var(--glass2)">Pragmatic Play</button>
+      <button style="background:var(--glass2);color:#fff;padding:.3rem .7rem;border-radius:20px;font-weight:700;font-size:.7rem;white-space:nowrap;border:1px solid var(--glass2)">PG Soft</button>
+      <button style="background:var(--glass2);color:#fff;padding:.3rem .7rem;border-radius:20px;font-weight:700;font-size:.7rem;white-space:nowrap;border:1px solid var(--glass2)">Habanero</button>
+      <button style="background:var(--glass2);color:#fff;padding:.3rem .7rem;border-radius:20px;font-weight:700;font-size:.7rem;white-space:nowrap;border:1px solid var(--glass2)">Joker</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="slot-grid">
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#1a237e,#283593)">🐯<div class="game-badge badge-hot">HOT</div></div><div class="slot-name">Fortune Tiger</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#4a148c,#6a1b9a)">⚡<div class="game-badge badge-jackpot">JACKPOT</div></div><div class="slot-name">Gates Olympus</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#b71c1c,#c62828)">🐉<div class="game-badge badge-new">NEW</div></div><div class="slot-name">Dragon's Fortune</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#e65100,#f57c00)">🍀</div><div class="slot-name">Lucky Clover</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">💎<div class="game-badge badge-hot">HOT</div></div><div class="slot-name">Diamond Queen</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#880e4f,#ad1457)">🌙</div><div class="slot-name">Moon Princess</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#006064,#00838f)">🏺<div class="game-badge badge-jackpot">JACKPOT</div></div><div class="slot-name">Book of Ra</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#37474f,#455a64)">🤖</div><div class="slot-name">Cyber City</div></div>
+      <div class="slot-card"><div class="slot-thumb" style="background:linear-gradient(135deg,#f57f17,#f9a825)">🦁<div class="game-badge badge-new">NEW</div></div><div class="slot-name">Wild Safari</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FISHING PAGE -->
+<div id="page-fishing" class="page">
+  <div style="background:linear-gradient(135deg,#006064,#0097a7);padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold);margin-bottom:.4rem">🎣 Fishing Games</div>
+    <div style="color:rgba(255,255,255,.7);font-size:.75rem">Multiplayer arcade fishing • Real-time wins</div>
+  </div>
+  <div class="section">
+    <div class="fish-grid">
+      <div class="fish-card">
+        <div class="fish-thumb">🐠</div>
+        <div class="fish-info">
+          <div class="fish-name">Fish Hunter Pro</div>
+          <div class="fish-multi">Up to 500x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 1,240 playing</div>
+        </div>
+      </div>
+      <div class="fish-card">
+        <div class="fish-thumb">🦈</div>
+        <div class="fish-info">
+          <div class="fish-name">Mega Shark Hunt</div>
+          <div class="fish-multi">Up to 1000x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 890 playing</div>
+        </div>
+      </div>
+      <div class="fish-card">
+        <div class="fish-thumb">🐡</div>
+        <div class="fish-info">
+          <div class="fish-name">Ocean King 3</div>
+          <div class="fish-multi">Up to 800x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 2,100 playing</div>
+        </div>
+      </div>
+      <div class="fish-card">
+        <div class="fish-thumb">🦑</div>
+        <div class="fish-info">
+          <div class="fish-name">Deep Sea Quest</div>
+          <div class="fish-multi">Up to 300x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 560 playing</div>
+        </div>
+      </div>
+      <div class="fish-card">
+        <div class="fish-thumb">🐬</div>
+        <div class="fish-info">
+          <div class="fish-name">Dolphin Treasure</div>
+          <div class="fish-multi">Up to 400x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 780 playing</div>
+        </div>
+      </div>
+      <div class="fish-card">
+        <div class="fish-thumb">🐙</div>
+        <div class="fish-info">
+          <div class="fish-name">Kraken Attack</div>
+          <div class="fish-multi">Up to 2000x Multiplier</div>
+          <div style="font-size:.62rem;color:rgba(255,255,255,.6);margin-top:.2rem">👥 430 playing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LOTTERY PAGE -->
+<div id="page-lottery" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">🎱 4D Lottery</div>
+    <div style="color:#aac4ff;font-size:.75rem;margin-top:.3rem">Live draw results & predictions</div>
+  </div>
+  <div class="section">
+    <div class="lottery-draw">
+      <div class="lottery-name">🇲🇾 Magnum 4D</div>
+      <div class="lottery-date">Draw Date: Wednesday, 29 Jan 2025</div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-bottom:.5rem">1st Prize</div>
+      <div class="lottery-balls">
+        <div class="ball">4</div><div class="ball">8</div><div class="ball">2</div><div class="ball">9</div>
+      </div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-top:.6rem;margin-bottom:.4rem">2nd Prize</div>
+      <div class="lottery-balls"><div class="ball">7</div><div class="ball">3</div><div class="ball">1</div><div class="ball">5</div></div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-top:.6rem;margin-bottom:.4rem">3rd Prize</div>
+      <div class="lottery-balls"><div class="ball">9</div><div class="ball">0</div><div class="ball">6</div><div class="ball">2</div></div>
+    </div>
+    <div class="lottery-draw">
+      <div class="lottery-name">🎯 Da Ma Cai 1+3D</div>
+      <div class="lottery-date">Draw Date: Wednesday, 29 Jan 2025</div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-bottom:.5rem">1st Prize</div>
+      <div class="lottery-balls">
+        <div class="ball">5</div><div class="ball">1</div><div class="ball">7</div><div class="ball">8</div>
+      </div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-top:.6rem;margin-bottom:.4rem">Special</div>
+      <div class="lottery-balls"><div class="ball ball-sp">2</div><div class="ball ball-sp">4</div><div class="ball ball-sp">9</div><div class="ball ball-sp">0</div></div>
+    </div>
+    <div class="lottery-draw">
+      <div class="lottery-name">🌟 Toto 6/58</div>
+      <div class="lottery-date">Draw Date: Saturday, 1 Feb 2025</div>
+      <div style="color:#aac4ff;font-size:.7rem;margin-bottom:.5rem">Jackpot Numbers</div>
+      <div class="lottery-balls">
+        <div class="ball">3</div><div class="ball">11</div><div class="ball">24</div>
+        <div class="ball">37</div><div class="ball">42</div><div class="ball">55</div>
+        <div class="ball ball-sp">8</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROMOTION PAGE -->
+<div id="page-promo" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">🎁 Promotions</div>
+    <div style="color:#aac4ff;font-size:.75rem;margin-top:.3rem">Exclusive bonuses for all members</div>
+  </div>
+  <div class="section">
+    <div style="background:linear-gradient(135deg,#1a237e,#0d2370);border-radius:16px;padding:1.2rem;margin-bottom:.8rem;border:1.5px solid rgba(245,197,66,.3)">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:1.2rem;font-weight:900;margin-bottom:.3rem">🎊 100% Welcome Bonus</div>
+      <div style="color:#fff;font-weight:600;font-size:.82rem;margin-bottom:.3rem">First Deposit Bonus up to MYR 3,000</div>
+      <div style="color:#aac4ff;font-size:.72rem;margin-bottom:.8rem;line-height:1.6">• Min deposit: MYR 30 • Max bonus: MYR 3,000<br>• Rollover: 10x • Valid for: New members only</div>
+      <button class="btn-gold" style="width:auto;padding:.45rem 1.5rem;border-radius:22px;font-size:.8rem" onclick="showPage('register')">Claim Bonus</button>
+    </div>
+    <div style="background:linear-gradient(135deg,#4a148c,#6a1b9a);border-radius:16px;padding:1.2rem;margin-bottom:.8rem">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:1.1rem;font-weight:900;margin-bottom:.3rem">💸 Daily 10% Cashback</div>
+      <div style="color:#fff;font-weight:600;font-size:.82rem;margin-bottom:.3rem">Get back 10% on all daily losses</div>
+      <div style="color:rgba(255,255,255,.7);font-size:.72rem;margin-bottom:.8rem;line-height:1.6">• No min loss required • Credited daily at 00:00<br>• Max cashback: MYR 500/day • All games eligible</div>
+      <button style="background:var(--gold);color:var(--navy);padding:.45rem 1.5rem;border-radius:22px;font-weight:800;font-size:.8rem">Claim</button>
+    </div>
+    <div style="background:linear-gradient(135deg,#006064,#00838f);border-radius:16px;padding:1.2rem;margin-bottom:.8rem">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:1.1rem;font-weight:900;margin-bottom:.3rem">👥 Referral Bonus</div>
+      <div style="color:#fff;font-weight:600;font-size:.82rem;margin-bottom:.3rem">Earn MYR 38 per successful referral</div>
+      <div style="color:rgba(255,255,255,.7);font-size:.72rem;margin-bottom:.8rem;line-height:1.6">• Unlimited referrals • Friend must deposit MYR 50+<br>• Bonus credited instantly • No expiry</div>
+      <button style="background:var(--gold);color:var(--navy);padding:.45rem 1.5rem;border-radius:22px;font-weight:800;font-size:.8rem" onclick="showPage('affiliate')">Refer Now</button>
+    </div>
+    <div style="background:linear-gradient(135deg,#b71c1c,#c62828);border-radius:16px;padding:1.2rem;margin-bottom:.8rem">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:1.1rem;font-weight:900;margin-bottom:.3rem">🏆 VIP Weekly Bonus</div>
+      <div style="color:#fff;font-weight:600;font-size:.82rem;margin-bottom:.3rem">Up to MYR 2,888 for Diamond members</div>
+      <div style="color:rgba(255,255,255,.7);font-size:.72rem;margin-bottom:.8rem;line-height:1.6">• Exclusive to VIP members • Credited every Monday<br>• Based on previous week turnover • Auto-credited</div>
+      <button style="background:var(--gold);color:var(--navy);padding:.45rem 1.5rem;border-radius:22px;font-weight:800;font-size:.8rem" onclick="showPage('vip')">Join VIP</button>
+    </div>
+    <div style="background:linear-gradient(135deg,#e65100,#f57c00);border-radius:16px;padding:1.2rem">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:1.1rem;font-weight:900;margin-bottom:.3rem">⚽ Sports Rebate 5%</div>
+      <div style="color:#fff;font-weight:600;font-size:.82rem;margin-bottom:.3rem">Weekly 5% rebate on all sportsbook bets</div>
+      <div style="color:rgba(255,255,255,.7);font-size:.72rem;margin-bottom:.8rem;line-height:1.6">• Min bet: MYR 20 • Valid odds: 1.50+ • Credited Mondays<br>• Unlimited rebate amount • No rollover required</div>
+      <button style="background:var(--gold);color:var(--navy);padding:.45rem 1.5rem;border-radius:22px;font-weight:800;font-size:.8rem" onclick="showPage('sports')">Bet Now</button>
+    </div>
+  </div>
+</div>
+
+<!-- VIP PAGE -->
+<div id="page-vip" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem;text-align:center">
+    <div style="font-size:2.5rem;margin-bottom:.4rem">👑</div>
+    <div style="font-family:'Cinzel',serif;font-weight:900;font-size:1.3rem;color:var(--gold)">VIP Club</div>
+    <div style="color:#aac4ff;font-size:.78rem;margin-top:.3rem">Exclusive rewards for loyal members</div>
+  </div>
+  <div class="section">
+    <div style="background:#fff;border-radius:16px;padding:1rem;box-shadow:var(--card-shadow);margin-bottom:.8rem;border-left:4px solid #c0c0c0">
+      <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem">
+        <div style="font-size:2rem">🥈</div>
+        <div><div style="font-family:'Cinzel',serif;font-weight:900;font-size:1.1rem;color:var(--navy)">Silver</div><div style="font-size:.7rem;color:#7a8fa6">Deposit MYR 500 - 4,999</div></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.4rem">
+        <span style="background:#f0f4ff;color:var(--navy);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">5% Cashback</span>
+        <span style="background:#f0f4ff;color:var(--navy);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">MYR 50 Birthday Bonus</span>
+        <span style="background:#f0f4ff;color:var(--navy);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Priority Support</span>
+      </div>
+    </div>
+    <div style="background:#fff;border-radius:16px;padding:1rem;box-shadow:var(--card-shadow);margin-bottom:.8rem;border-left:4px solid var(--gold)">
+      <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem">
+        <div style="font-size:2rem">🥇</div>
+        <div><div style="font-family:'Cinzel',serif;font-weight:900;font-size:1.1rem;color:var(--navy)">Gold</div><div style="font-size:.7rem;color:#7a8fa6">Deposit MYR 5,000 - 19,999</div></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.4rem">
+        <span style="background:#fff8e1;color:#f57f17;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">8% Cashback</span>
+        <span style="background:#fff8e1;color:#f57f17;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">MYR 188 Birthday</span>
+        <span style="background:#fff8e1;color:#f57f17;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Dedicated Manager</span>
+        <span style="background:#fff8e1;color:#f57f17;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Weekly Bonus</span>
+      </div>
+    </div>
+    <div style="background:#fff;border-radius:16px;padding:1rem;box-shadow:var(--card-shadow);margin-bottom:.8rem;border-left:4px solid #4facfe">
+      <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem">
+        <div style="font-size:2rem">🏆</div>
+        <div><div style="font-family:'Cinzel',serif;font-weight:900;font-size:1.1rem;color:var(--navy)">Platinum</div><div style="font-size:.7rem;color:#7a8fa6">Deposit MYR 20,000 - 99,999</div></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.4rem">
+        <span style="background:#e3f2fd;color:#1565c0;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">12% Cashback</span>
+        <span style="background:#e3f2fd;color:#1565c0;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">MYR 888 Birthday</span>
+        <span style="background:#e3f2fd;color:#1565c0;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Luxury Gifts</span>
+        <span style="background:#e3f2fd;color:#1565c0;padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">VIP Events</span>
+      </div>
+    </div>
+    <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:16px;padding:1rem;border:2px solid var(--gold)">
+      <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem">
+        <div style="font-size:2rem">💎</div>
+        <div><div style="font-family:'Cinzel',serif;font-weight:900;font-size:1.1rem;color:var(--gold)">Diamond</div><div style="font-size:.7rem;color:#aac4ff">Deposit MYR 100,000+</div></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.4rem">
+        <span style="background:rgba(245,197,66,.2);color:var(--gold);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">20% Cashback</span>
+        <span style="background:rgba(245,197,66,.2);color:var(--gold);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">MYR 2,888 Birthday</span>
+        <span style="background:rgba(245,197,66,.2);color:var(--gold);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Personal Concierge</span>
+        <span style="background:rgba(245,197,66,.2);color:var(--gold);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Travel Packages</span>
+        <span style="background:rgba(245,197,66,.2);color:var(--gold);padding:.25rem .6rem;border-radius:8px;font-size:.68rem;font-weight:700">Macau Tour</span>
+      </div>
+    </div>
+    <button class="btn-primary" style="margin-top:1.2rem" onclick="showPage('register')">Become VIP Member</button>
+  </div>
+</div>
+
+<!-- REGISTER PAGE -->
+<div id="page-register" class="page">
+  <div class="form-page">
+    <div class="form-hero">
+      <div class="form-logo">⬡ Probet333</div>
+      <div class="form-sub">Create your account to start winning!</div>
+    </div>
+    <div class="form-card">
+      <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--navy);margin-bottom:1.2rem;text-align:center">Create Account</div>
+      <div class="form-group">
+        <label class="form-label">👤 Username</label>
+        <input class="form-input" placeholder="Enter username" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">📧 Email Address</label>
+        <input class="form-input" type="email" placeholder="yourname@email.com" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">📱 Phone Number</label>
+        <div style="display:flex;gap:.5rem">
+          <select class="form-input" style="width:90px;flex-shrink:0"><option>+60</option><option>+65</option><option>+66</option><option>+62</option></select>
+          <input class="form-input" placeholder="11-1234 5678" style="flex:1" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">🔒 Password</label>
+        <input class="form-input" type="password" placeholder="Min 8 characters" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">🔑 Referral Code (Optional)</label>
+        <input class="form-input" placeholder="Enter referral code" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">🌐 Language</label>
+        <select class="form-input">
+          <option>English</option>
+          <option>中文（简体）</option>
+          <option>Bahasa Melayu</option>
+        </select>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:.5rem;margin-bottom:1rem;font-size:.72rem;color:#7a8fa6">
+        <input type="checkbox" style="margin-top:2px" />
+        <span>I am 18+ years old and agree to the <a href="#" style="color:var(--blue)">Terms & Conditions</a> and <a href="#" style="color:var(--blue)">Privacy Policy</a></span>
+      </div>
+      <button class="btn-gold">Create Account 🎉</button>
+      <div style="text-align:center;margin-top:1rem;font-size:.78rem;color:#7a8fa6">
+        Already have an account? <a href="#" style="color:var(--blue);font-weight:700" onclick="showPage('login')">Login</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="page-login" class="page">
+  <div class="form-page">
+    <div class="form-hero">
+      <div class="form-logo">⬡ Probet333</div>
+      <div class="form-sub">Welcome back! Log in to your account</div>
+    </div>
+    <div class="form-card">
+      <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--navy);margin-bottom:1.2rem;text-align:center">Login</div>
+      <div style="display:flex;background:#f0f4ff;border-radius:12px;padding:.3rem;margin-bottom:1.2rem">
+        <button id="login-email-tab" onclick="switchLoginTab('email')" style="flex:1;padding:.5rem;border-radius:10px;font-weight:700;font-size:.8rem;background:var(--navy);color:#fff;transition:all .2s">📧 Email</button>
+        <button id="login-phone-tab" onclick="switchLoginTab('phone')" style="flex:1;padding:.5rem;border-radius:10px;font-weight:700;font-size:.8rem;background:transparent;color:var(--navy);transition:all .2s">📱 Phone</button>
+      </div>
+      <div id="login-email-form">
+        <div class="form-group">
+          <label class="form-label">📧 Email Address</label>
+          <input class="form-input" type="email" placeholder="yourname@email.com" />
+        </div>
+      </div>
+      <div id="login-phone-form" style="display:none">
+        <div class="form-group">
+          <label class="form-label">📱 Phone Number</label>
+          <input class="form-input" placeholder="+60 11-1234 5678" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">🔒 Password</label>
+        <input class="form-input" type="password" placeholder="Enter password" />
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem">
+        <label style="display:flex;align-items:center;gap:.4rem;font-size:.75rem;color:#7a8fa6">
+          <input type="checkbox" /> Remember Me
+        </label>
+        <a href="#" style="color:var(--blue);font-size:.75rem;font-weight:700">Forgot Password?</a>
+      </div>
+      <button class="btn-primary" onclick="showPage('profile')">Login</button>
+      <div style="text-align:center;margin-top:1rem;font-size:.78rem;color:#7a8fa6">
+        New member? <a href="#" style="color:var(--blue);font-weight:700" onclick="showPage('register')">Register Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROFILE PAGE -->
+<div id="page-profile" class="page">
+  <div class="profile-hero">
+    <div class="profile-avatar">👤</div>
+    <div class="profile-name">Ahmad Rahman</div>
+    <div class="profile-vip">👑 Gold VIP</div>
+    <div class="stats-row">
+      <div class="stat-box"><div class="stat-val">MYR 8,240</div><div class="stat-key">Total Won</div></div>
+      <div class="stat-box"><div class="stat-val">342</div><div class="stat-key">Bets Placed</div></div>
+      <div class="stat-box"><div class="stat-val">68%</div><div class="stat-key">Win Rate</div></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="menu-item" onclick="showPage('wallet')"><span class="menu-item-icon">💰</span>My Wallet<span class="menu-arrow">›</span></div>
+    <div class="menu-item"><span class="menu-item-icon">🎫</span>Betting History<span class="menu-arrow">›</span></div>
+    <div class="menu-item" onclick="showPage('missions')"><span class="menu-item-icon">🎯</span>Daily Missions<span class="menu-arrow">›</span></div>
+    <div class="menu-item" onclick="showPage('vip')"><span class="menu-item-icon">👑</span>VIP Status<span class="menu-arrow">›</span></div>
+    <div class="menu-item"><span class="menu-item-icon">🔔</span>Notifications<span class="menu-arrow">›</span></div>
+    <div class="menu-item" onclick="showPage('affiliate')"><span class="menu-item-icon">👥</span>Refer & Earn<span class="menu-arrow">›</span></div>
+    <div class="menu-item"><span class="menu-item-icon">🔒</span>Security Settings<span class="menu-arrow">›</span></div>
+    <div class="menu-item"><span class="menu-item-icon">🌐</span>Language / 语言<span class="menu-arrow">›</span></div>
+    <div class="menu-item" onclick="showPage('help')"><span class="menu-item-icon">❓</span>Help Center<span class="menu-arrow">›</span></div>
+    <div class="menu-item" style="color:var(--red)"><span class="menu-item-icon">🚪</span>Logout<span class="menu-arrow">›</span></div>
+  </div>
+</div>
+
+<!-- WALLET PAGE -->
+<div id="page-wallet" class="page">
+  <div class="wallet-hero">
+    <div class="wallet-bal-label">Total Balance</div>
+    <div class="wallet-balance">MYR 1,840.50</div>
+    <div style="color:#aac4ff;font-size:.72rem;margin-top:.2rem">Bonus Wallet: MYR 350.00</div>
+    <div class="wallet-actions">
+      <button class="wallet-btn">💳 Deposit</button>
+      <button class="wallet-btn">🏦 Withdraw</button>
+      <button class="wallet-btn">↔️ Transfer</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-title" style="margin-bottom:.8rem">Recent Transactions</div>
+    <div class="tx-row">
+      <div class="tx-icon tx-deposit">💳</div>
+      <div class="tx-info"><div class="tx-title">FPX Deposit</div><div class="tx-date">Today, 14:32</div></div>
+      <div class="tx-amount tx-pos">+MYR 500</div>
+    </div>
+    <div class="tx-row">
+      <div class="tx-icon" style="background:#e8eaf6;margin-right:.75rem">🎰</div>
+      <div class="tx-info"><div class="tx-title">Fortune Tiger Win</div><div class="tx-date">Today, 12:15</div></div>
+      <div class="tx-amount tx-pos">+MYR 240</div>
+    </div>
+    <div class="tx-row">
+      <div class="tx-icon tx-withdraw">🏦</div>
+      <div class="tx-info"><div class="tx-title">Bank Withdrawal</div><div class="tx-date">Yesterday, 20:45</div></div>
+      <div class="tx-amount tx-neg">-MYR 1,000</div>
+    </div>
+    <div class="tx-row">
+      <div class="tx-icon tx-deposit">🎁</div>
+      <div class="tx-info"><div class="tx-title">Daily Cashback</div><div class="tx-date">Yesterday, 00:00</div></div>
+      <div class="tx-amount tx-pos">+MYR 85</div>
+    </div>
+    <div class="tx-row">
+      <div class="tx-icon" style="background:#fff3e0;margin-right:.75rem">⚽</div>
+      <div class="tx-info"><div class="tx-title">Sports Bet - EPL</div><div class="tx-date">Jan 27, 22:00</div></div>
+      <div class="tx-amount tx-neg">-MYR 200</div>
+    </div>
+    <div class="tx-row">
+      <div class="tx-icon tx-deposit">💳</div>
+      <div class="tx-info"><div class="tx-title">Touch'N Go Deposit</div><div class="tx-date">Jan 26, 16:40</div></div>
+      <div class="tx-amount tx-pos">+MYR 300</div>
+    </div>
+  </div>
+</div>
+
+<!-- MISSIONS PAGE -->
+<div id="page-missions" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">🎯 Daily Missions</div>
+    <div style="color:#aac4ff;font-size:.75rem;margin-top:.3rem">Resets daily at 00:00 MYT</div>
+    <div style="display:flex;align-items:center;gap:.7rem;margin-top:.8rem">
+      <div style="flex:1;background:rgba(255,255,255,.15);border-radius:8px;height:8px;overflow:hidden">
+        <div style="width:60%;background:linear-gradient(90deg,var(--gold),#f0a500);height:100%;border-radius:8px"></div>
+      </div>
+      <span style="color:var(--gold);font-weight:800;font-size:.8rem">3/5</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="mission-card">
+      <div class="mission-icon">📅</div>
+      <div class="mission-info">
+        <div class="mission-title">Daily Login</div>
+        <div class="mission-desc">Login to Probet333 today</div>
+        <div class="mission-progress"><div class="mission-bar" style="width:100%"></div></div>
+      </div>
+      <div class="mission-done">Done ✓</div>
+    </div>
+    <div class="mission-card">
+      <div class="mission-icon">🎰</div>
+      <div class="mission-info">
+        <div class="mission-title">Play 10 Slot Spins</div>
+        <div class="mission-desc">7/10 completed</div>
+        <div class="mission-progress"><div class="mission-bar" style="width:70%"></div></div>
+      </div>
+      <div class="mission-claim">Claim</div>
+    </div>
+    <div class="mission-card">
+      <div class="mission-icon">⚽</div>
+      <div class="mission-info">
+        <div class="mission-title">Place 2 Sports Bets</div>
+        <div class="mission-desc">2/2 completed</div>
+        <div class="mission-progress"><div class="mission-bar" style="width:100%"></div></div>
+      </div>
+      <div class="mission-done">Done ✓</div>
+    </div>
+    <div class="mission-card">
+      <div class="mission-icon">👥</div>
+      <div class="mission-info">
+        <div class="mission-title">Refer 1 Friend</div>
+        <div class="mission-desc">0/1 completed</div>
+        <div class="mission-progress"><div class="mission-bar" style="width:0%"></div></div>
+      </div>
+      <div class="mission-claim" style="background:#f0f4ff;color:var(--navy)">Go</div>
+    </div>
+    <div class="mission-card">
+      <div class="mission-icon">💰</div>
+      <div class="mission-info">
+        <div class="mission-title">Deposit MYR 100</div>
+        <div class="mission-desc">Done! Earn MYR 5 bonus</div>
+        <div class="mission-progress"><div class="mission-bar" style="width:100%"></div></div>
+      </div>
+      <div class="mission-claim">Claim</div>
+    </div>
+    <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:16px;padding:1rem;text-align:center;margin-top:.8rem;border:1.5px solid rgba(245,197,66,.3)">
+      <div style="color:var(--gold);font-family:'Cinzel',serif;font-size:.9rem;font-weight:700;margin-bottom:.3rem">Complete All 5 Missions</div>
+      <div style="color:#aac4ff;font-size:.75rem;margin-bottom:.7rem">Earn a bonus of MYR 38 + 50 Free Spins</div>
+      <button style="background:var(--gold);color:var(--navy);padding:.5rem 2rem;border-radius:22px;font-weight:800;font-size:.82rem">Claim All Rewards</button>
+    </div>
+  </div>
+</div>
+
+<!-- LEADERBOARD PAGE -->
+<div id="page-leaderboard" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">🏆 Leaderboard</div>
+    <div style="display:flex;gap:.5rem;margin-top:.7rem">
+      <button style="background:var(--gold);color:var(--navy);padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem">Weekly</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">Monthly</button>
+      <button style="background:var(--glass2);color:#fff;padding:.35rem .8rem;border-radius:20px;font-weight:700;font-size:.75rem;border:1px solid var(--glass2)">VIP Rank</button>
+    </div>
+  </div>
+  <div class="section">
+    <div class="lb-row"><div class="lb-rank lb-rank-1">1</div><div>🏆</div><div class="lb-name">King_Bettor_88</div><div class="lb-amount">MYR 48,200</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-2">2</div><div>🥈</div><div class="lb-name">LuckyMalaysia</div><div class="lb-amount">MYR 31,500</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-3">3</div><div>🥉</div><div class="lb-name">Dragon_Master_KL</div><div class="lb-amount">MYR 24,800</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">4</div><div>⭐</div><div class="lb-name">SlotKing_PG</div><div class="lb-amount">MYR 19,200</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">5</div><div>⭐</div><div class="lb-name">WinnerWinner99</div><div class="lb-amount">MYR 15,700</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">6</div><div>⭐</div><div class="lb-name">BigFish_Hunter</div><div class="lb-amount">MYR 12,400</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">7</div><div>⭐</div><div class="lb-name">AhmadBetPro</div><div class="lb-amount">MYR 9,800</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">8</div><div>⭐</div><div class="lb-name">MeiLin_Casino</div><div class="lb-amount">MYR 7,600</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">9</div><div>⭐</div><div class="lb-name">Jackpot_Chaser</div><div class="lb-amount">MYR 5,300</div></div>
+    <div class="lb-row"><div class="lb-rank lb-rank-n">10</div><div>⭐</div><div class="lb-name">ProBettor_JB</div><div class="lb-amount">MYR 4,100</div></div>
+    <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:14px;padding:.9rem;text-align:center;margin-top:.8rem;border:1.5px solid rgba(245,197,66,.3)">
+      <div style="color:#aac4ff;font-size:.75rem">Your Current Rank</div>
+      <div style="font-family:'Cinzel',serif;color:var(--gold);font-size:1.3rem;font-weight:900">#47</div>
+      <div style="color:#aac4ff;font-size:.72rem">MYR 8,240 this week</div>
+    </div>
+  </div>
+</div>
+
+<!-- AFFILIATE PAGE -->
+<div id="page-affiliate" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">👥 Affiliate Program</div>
+    <div style="color:#aac4ff;font-size:.75rem;margin-top:.3rem">Earn commission for every referral</div>
+  </div>
+  <div class="section">
+    <div class="affiliate-hero">
+      <div style="color:#fff;font-weight:700;font-size:.88rem;margin-bottom:.3rem">Your Referral Code</div>
+      <div class="aff-ref-box">
+        <div class="aff-code">PB333-AHMAD88</div>
+        <div style="color:#aac4ff;font-size:.7rem;margin-top:.4rem">Tap to copy • Share to earn</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.8rem">
+        <div style="background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem;text-align:center">
+          <div style="color:var(--gold);font-weight:800;font-size:1rem">12</div>
+          <div style="color:#aac4ff;font-size:.62rem">Referrals</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem;text-align:center">
+          <div style="color:var(--gold);font-weight:800;font-size:1rem">MYR 456</div>
+          <div style="color:#aac4ff;font-size:.62rem">Earned</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem;text-align:center">
+          <div style="color:var(--gold);font-weight:800;font-size:1rem">2.5%</div>
+          <div style="color:#aac4ff;font-size:.62rem">Commission</div>
+        </div>
+      </div>
+    </div>
+    <div style="font-weight:700;color:var(--navy);margin-bottom:.6rem">Commission Structure</div>
+    <div style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--card-shadow);margin-bottom:1rem">
+      <table class="comm-table">
+        <tr><th>Tier</th><th>Referrals</th><th>Commission</th></tr>
+        <tr><td>Bronze</td><td>1-9</td><td style="color:var(--blue);font-weight:700">1% turnover</td></tr>
+        <tr><td>Silver</td><td>10-49</td><td style="color:var(--blue);font-weight:700">1.5% turnover</td></tr>
+        <tr><td>Gold</td><td>50-199</td><td style="color:var(--gold2);font-weight:700">2.5% turnover</td></tr>
+        <tr><td>Platinum</td><td>200+</td><td style="color:var(--red);font-weight:700">3.5% turnover</td></tr>
+      </table>
+    </div>
+    <button class="btn-gold">Share Referral Link 🔗</button>
+  </div>
+</div>
+
+<!-- DOWNLOAD PAGE -->
+<div id="page-download" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem;text-align:center">
+    <div style="font-size:3rem;margin-bottom:.4rem">📱</div>
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.2rem;color:var(--gold)">Download Probet333 App</div>
+    <div style="color:#aac4ff;font-size:.78rem;margin-top:.3rem">Best experience on mobile</div>
+  </div>
+  <div class="section">
+    <div class="dl-card">
+      <div class="dl-icon">🍎</div>
+      <div style="flex:1">
+        <div style="font-weight:700;color:var(--navy)">iOS App Store</div>
+        <div style="font-size:.72rem;color:#7a8fa6">iPhone & iPad • iOS 14+</div>
+        <div style="font-size:.68rem;color:#7a8fa6;margin-top:.2rem">⭐⭐⭐⭐⭐ 4.8 rating</div>
+      </div>
+      <button class="dl-btn">Download</button>
+    </div>
+    <div class="dl-card">
+      <div class="dl-icon">🤖</div>
+      <div style="flex:1">
+        <div style="font-weight:700;color:var(--navy)">Android APK</div>
+        <div style="font-size:.72rem;color:#7a8fa6">Direct install • Android 8+</div>
+        <div style="font-size:.68rem;color:#7a8fa6;margin-top:.2rem">Size: 42MB • v3.3.3</div>
+      </div>
+      <button class="dl-btn">Download</button>
+    </div>
+    <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:16px;padding:1.2rem;text-align:center;border:1.5px solid rgba(245,197,66,.25)">
+      <div style="color:var(--gold);font-weight:700;margin-bottom:.5rem">📷 Scan QR Code</div>
+      <div style="width:120px;height:120px;background:#fff;border-radius:12px;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:.7rem;color:#333;border:3px solid var(--gold)">
+        <div style="text-align:center;padding:.5rem">
+          <div style="font-size:1.5rem">⬡</div>
+          <div style="font-weight:700;font-size:.65rem;color:var(--navy)">Probet333</div>
+          <div style="font-size:.55rem;color:#7a8fa6">QR Code</div>
+        </div>
+      </div>
+      <div style="color:#aac4ff;font-size:.72rem;margin-top:.7rem">Scan with your phone camera</div>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:1rem;box-shadow:var(--card-shadow);margin-top:.8rem">
+      <div style="font-weight:700;color:var(--navy);margin-bottom:.6rem">📖 Installation Guide</div>
+      <div style="font-size:.78rem;color:#7a8fa6;line-height:2">
+        1. Download the APK file<br>
+        2. Go to Settings → Security<br>
+        3. Enable "Unknown Sources"<br>
+        4. Open downloaded APK<br>
+        5. Tap Install → Complete
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HELP PAGE -->
+<div id="page-help" class="page">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--navy2));padding:1rem">
+    <div style="font-family:'Cinzel',serif;font-weight:700;font-size:1.1rem;color:var(--gold)">❓ Help Center</div>
+    <div style="color:#aac4ff;font-size:.75rem;margin-top:.3rem">We're here to help 24/7</div>
+  </div>
+  <div class="section">
+    <div class="help-card">
+      <div class="help-icon">💬</div>
+      <div>
+        <div style="font-weight:700;color:var(--navy)">Live Chat</div>
+        <div style="font-size:.72rem;color:#7a8fa6">Instant response • Available 24/7</div>
+        <div style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:.65rem;font-weight:700;padding:.2rem .5rem;border-radius:8px;margin-top:.3rem">● Online Now</div>
+      </div>
+    </div>
+    <div class="help-card">
+      <div class="help-icon">📧</div>
+      <div>
+        <div style="font-weight:700;color:var(--navy)">Email Support</div>
+        <div style="font-size:.72rem;color:#7a8fa6">support@probet333.com</div>
+        <div style="font-size:.65rem;color:#7a8fa6;margin-top:.2rem">Response within 2 hours</div>
+      </div>
+    </div>
+    <div class="help-card">
+      <div class="help-icon">📱</div>
+      <div>
+        <div style="font-weight:700;color:var(--navy)">WhatsApp / Telegram</div>
+        <div style="font-size:.72rem;color:#7a8fa6">+60 12-333 3333</div>
+        <div style="font-size:.65rem;color:#7a8fa6;margin-top:.2rem">Available 24/7</div>
+      </div>
+    </div>
+    <div style="margin-top:.8rem">
+      <div style="font-weight:700;color:var(--navy);margin-bottom:.6rem">Frequently Asked Questions</div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq('h0')">What payment methods are accepted? <span>+</span></div><div class="faq-a" id="faq-h0">We accept FPX, Touch 'N Go, Boost, GrabPay, DuitNow, VISA/Mastercard, and major Malaysian bank transfers.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq('h1')">What is the minimum deposit? <span>+</span></div><div class="faq-a" id="faq-h1">Minimum deposit is MYR 30. VIP members have no minimum and enjoy zero processing fees.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq('h2')">How long does withdrawal take? <span>+</span></div><div class="faq-a" id="faq-h2">Standard withdrawals take 5-15 minutes. VIP Gold and above enjoy instant withdrawals up to MYR 50,000 daily.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq('h3')">Responsible Gaming <span>+</span></div><div class="faq-a" id="faq-h3">We are committed to responsible gaming. Set deposit limits, self-exclusion, or take a cooling-off period anytime in your account settings. Gambling should be fun, not a financial burden. If you need help, contact our support team.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+  <button class="nav-item active" id="nav-home" onclick="showPage('home')"><span class="nav-icon">🏠</span>Home</button>
+  <button class="nav-item" id="nav-sports" onclick="showPage('sports')"><span class="nav-icon">⚽</span>Sports</button>
+  <button class="nav-item" id="nav-casino" onclick="showPage('casino')"><span class="nav-icon">🃏</span>Casino</button>
+  <button class="nav-item" id="nav-promo" onclick="showPage('promo')"><span class="nav-icon">🎁</span>Promo</button>
+  <button class="nav-item" id="nav-wallet" onclick="showPage('wallet')"><span class="nav-icon">💰</span>Wallet</button>
+  <button class="nav-item" id="nav-profile" onclick="showPage('profile')"><span class="nav-icon">👤</span>Profile</button>
+</nav>
+
+<script>
+// ===== PAGE ROUTING =====
+const navMap = {home:'home',sports:'sports',casino:'casino',promo:'promo',wallet:'wallet',profile:'profile'};
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const pg = document.getElementById('page-'+name);
+  if(pg){pg.classList.add('active');window.scrollTo(0,0);}
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  if(navMap[name]){
+    const navEl = document.getElementById('nav-'+navMap[name]);
+    if(navEl) navEl.classList.add('active');
+  }
+}
+
+// ===== HERO SLIDER =====
+let currentSlide = 0, slideTimer;
+const slides = document.querySelectorAll('.hero-slide');
+const dots = document.querySelectorAll('.hero-dot');
+function goSlide(n){
+  slides[currentSlide].classList.remove('active');
+  slides[currentSlide].classList.add('prev');
+  dots[currentSlide].classList.remove('active');
+  setTimeout(()=>slides[currentSlide].classList.remove('prev'),500);
+  currentSlide = n;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+function nextSlide(){
+  const next = (currentSlide+1) % slides.length;
+  goSlide(next);
+}
+slideTimer = setInterval(nextSlide, 4000);
+
+// ===== JACKPOT COUNTER =====
+let jackpot = 4283916;
+setInterval(()=>{
+  jackpot += Math.floor(Math.random()*23)+3;
+  document.getElementById('jackpot-num').textContent = 'MYR ' + jackpot.toLocaleString();
+},2800);
+
+// ===== FAQ TOGGLE =====
+function toggleFaq(id){
+  const el = document.getElementById('faq-'+id);
+  if(!el) return;
+  el.classList.toggle('open');
+  const icon = el.previousElementSibling.querySelector('span');
+  if(icon) icon.textContent = el.classList.contains('open') ? '−' : '+';
+}
+
+// ===== LANGUAGE SWITCHER =====
+const langs = ['EN','中文','MY'];
+let langIdx = 0;
+function cycleLang(){
+  langIdx = (langIdx+1)%langs.length;
+  document.getElementById('lang-label').textContent = langs[langIdx];
+}
+
+// ===== LOGIN TAB =====
+function switchLoginTab(tab){
+  const emailForm = document.getElementById('login-email-form');
+  const phoneForm = document.getElementById('login-phone-form');
+  const emailTab = document.getElementById('login-email-tab');
+  const phoneTab = document.getElementById('login-phone-tab');
+  if(tab==='email'){
+    emailForm.style.display='block';phoneForm.style.display='none';
+    emailTab.style.background='var(--navy)';emailTab.style.color='#fff';
+    phoneTab.style.background='transparent';phoneTab.style.color='var(--navy)';
+  } else {
+    emailForm.style.display='none';phoneForm.style.display='block';
+    phoneTab.style.background='var(--navy)';phoneTab.style.color='#fff';
+    emailTab.style.background='transparent';emailTab.style.color='var(--navy)';
+  }
+}
+
+// ===== ODD BUTTON TOGGLE =====
+document.addEventListener('click',function(e){
+  const btn = e.target.closest('.odd-btn');
+  if(!btn) return;
+  const row = btn.closest('.odds-row');
+  if(row) row.querySelectorAll('.odd-btn').forEach(b=>b.classList.remove('selected'));
+  btn.classList.toggle('selected');
+});
+</script>
+</body>
+</html>
